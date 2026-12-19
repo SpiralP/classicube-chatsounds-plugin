@@ -12,7 +12,7 @@ crate-type = ["cdylib"]
 anyhow = { version = "=1.0.105", features = ["backtrace"] }
 chatsounds = { git = "https://github.com/SpiralP/rust-chatsounds.git", branch = "main" }
 classicube-helpers = { git = "https://github.com/SpiralP/rust-classicube-helpers.git", branch = "main" }
-classicube-sys = "=6.0.4"
+classicube-sys = "=7.0.0"
 color-backtrace = { git = "https://github.com/SpiralP/color-backtrace-msgbox.git", branch = "master" }
 crossbeam-channel = "=0.5.17"
 futures = "=0.3.34"
